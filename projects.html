@@ -3,520 +3,84 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Projects</title>
-    <link rel="stylesheet" href="styles.css" />
+    <meta
+      name="description"
+      content="Selected projects by Abdulrahman Barashid across cybersecurity, cloud, databases and software development."
+    />
+    <title>Projects | Abdulrahman Barashid</title>
+
+    <!-- Fonts + icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
+
+    <link rel="stylesheet" href="styles.css" />
   </head>
+
   <body>
-    <!-- Navigation Bar -->
+    <!-- ===== Navigation ===== -->
     <nav class="navbar">
-      <div class="logo">Welcome to Abdulrahman's world</div>
-      <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="projects.html" class="active">Projects</a></li>
-      </ul>
+      <div class="container">
+        <a href="index.html" class="logo">
+          <span class="logo-mark"><i class="fa-solid fa-shield-halved"></i></span>
+          <span class="logo-text">Abdulrahman Barashid</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
     </nav>
 
-    <!-- Projects Section -->
-    <section id="projects">
+    <main>
       <div class="container">
-        <h2 class="section-title">
-          My <span class="highlight">Projects</span>
-        </h2>
-        <div class="projects-container">
-          <!-- Project Card 1 -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="assets/food.jpeg" alt="Project 1" />
-            </div>
-            <div class="project-content">
-              <h3>Food preservation system</h3>
-              <p class="project-title">Figma design</p>
-              <p class="project-description">
-                In CPIT-250, we have designed an app that help to reduce food
-                waste in a way to donate it for needers. You can sign in the app
-                wether your a needer or a donator.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                  <li>Waleed Albeladi</li>
-                  <li>Khalid Alghamdi</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a href="#" class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-          </div>
+        <header class="page-header reveal">
+          <p class="eyebrow">Portfolio</p>
+          <h1 class="page-title">Selected <span class="gradient-text">Projects</span></h1>
+          <p class="page-subtitle">
+            Academic and team projects spanning cybersecurity, cloud
+            infrastructure, databases, machine learning and software
+            development.
+          </p>
+        </header>
 
-          <!-- Project Card 2 -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="assets/Flutter.png" alt="Project 2" />
-            </div>
-            <div class="project-content">
-              <h3>Cats app</h3>
-              <p class="project-title">Mobile App</p>
-              <p class="project-description">
-                I used flutter and dart to devolep my first app, was about Cats
-                and its image. Then you can see every cat in details, like age,
-                weight and etc.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://github.com/Abdulrahman-Barashid/MyCats"
-                  class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-          </div>
-
-          <!-- Project Card 3 -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="assets/Database.png" alt="Project 3" />
-            </div>
-            <div class="project-content">
-              <h3>Database for a Furniture Store</h3>
-              <p class="project-title">Database</p>
-              <p class="project-description">
-                In CPIT-240, we developed a database for a furniture shop,
-                gaining valuable insights into database management. The system
-                streamlined inventory, customer data, sales, and supplier
-                information, ensuring efficient tracking and operations. We
-                designed a relational model linking products, customers, orders,
-                and suppliers for seamless data retrieval. I applied
-                normalization techniques for optimization and implemented
-                security measures to protect sensitive data. This project
-                enhanced my understanding of real-world database design and its
-                business applications.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                  <li>Yousef Samman</li>
-                  <li>Mazen Alshehri</li>
-                  <li>Ammar Binyamin</li>
-                  <li>Ali Binyamin</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a href="#" class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-          </div>
-
-          <!-- Project Card 4 -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="assets/ExamScheduler.png" alt="Project 4" />
-            </div>
-            <div class="project-content">
-              <h3>FCIT Exam Schedular</h3>
-              <p class="project-title">GUI using JAVAFX</p>
-              <p class="project-description">
-                in CPIT-305, we developed Exam Scheduler which is an application
-                that helps FCIT students or academic institutions efficiently
-                organize exam schedules. The project simplifies the process of
-                organizing and accessing exam schedules, reducing manual effort
-                and minimizing errors and enhanced user experience.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                  <li>Mohammad Alkhayat</li>
-                  <li>Hattan Alzahrani</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://github.com/Abdulrahman-Barashid/FCIT_Exam_Schuedlar-305-project-"
-                  class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-          </div>
-
-          <!-- Project Card 5 -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="assets/252pic.png" alt="Project 5" />
-            </div>
-            <div class="project-content">
-              <h3>Makkah Path</h3>
-              <p class="project-title">Mobile App (First release)</p>
-              <p class="project-description">
-                in CPIT-252, with the use of design patterns we developed an app
-                that aims to improve transportation for both Umrah performers
-                and visitors to Makkah. By incorporating a bus reservation
-                system and QR code technology, we ensure that transportation is
-                safer, more comfortable, and more convenient.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                  <li>Mohammad Alkhayat</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://github.com/cpit252-fall-24-IT2/project-makkahpath"
-                  class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-          </div>
-
-          <!-- Project Card 6 -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="assets/370pic.png" alt="Project 6" />
-            </div>
-            <div class="project-content">
-              <h3>Network</h3>
-              <p class="project-title">Packet tracer</p>
-              <p class="project-description">
-                in CPIT-370, we designined and implemented a network
-                infrastructure for 4 labs in a building, each lab contains 14
-                devices (hosts), and there is room for the router and the switch
-                in which our network system will be controlled and maintained.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                  <li>Muayad Bajandooh</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a href="#" class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-          </div>
-          <!-- Project Card 7 -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="assets/251pic.png" alt="Project 7" />
-            </div>
-            <div class="project-content">
-              <h3>cinema reservation app</h3>
-              <p class="project-title">Mobile App</p>
-              <p class="project-description">
-                In CPIT-251, we developed a cinema reservation app that brings
-                multiple cinema companies onto one platform, offering diverse
-                movie options with personalized recommendations. It provides
-                real-time showtimes, seat availability, and a dynamic pricing
-                system with special discounts. The app enhances the movie-going
-                experience by simplifying reservations and fostering a community
-                for film enthusiasts.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                  <li>Mohammad Alkhayat</li>
-                  <li>Mazen Alshehri</li>
-                  <li>Hattan Alzahrani</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://github.com/alshehrimazen/CPIT-251"
-                  class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-          </div>
-          <!-- Project Card 8 -->
-          <div class="project-card">
-            <div class="project-image-slider">
-              <img src="assets/Auth.png" alt="Auth page" class="active" />
-              <img src="assets/Home.png" alt="Home page" />
-              <img src="assets/Guide1.png" alt="Guide1" />
-              <img src="assets/Guide2.png" alt="Guide2" />
-              <img src="assets/plan1.png" alt="plan step 1" />
-              <img src="assets/plan2.png" alt="plan step 2" />
-              <img src="assets/plan3.png" alt="plan step 3" />
-              <img src="assets/GenP1.png" alt="generated plan" />
-              <img src="assets/GenP2.png" alt="generated plan" />
-              <img src="assets/Splan.png" alt="Your saved plan" />
-
-              <button class="slider-btn prev-btn">&#10094;</button>
-              <button class="slider-btn next-btn">&#10095;</button>
-            </div>
-
-            <div class="project-content">
-              <h3>Makkah tour</h3>
-              <p class="project-title">Web App</p>
-              <p class="project-description">
-                In CPIT-405, we developed a web application using React. Designed to help
-                Muslims plan a smooth and personalized Umrah journey. It uses AI
-                to generate smart itineraries based on user input such as travel
-                dates, budget, city, and preferences for transportation and
-                historical sites.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                  <li>Mazen Alshehri</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a
-                  href="https://github.com/alshehrimazen/Umrah-App"
-                  class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-          </div>
-
-          <!-- Project Card 9 -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="assets/345 pic1.png" alt="Project 9" />
-            </div>
-             <div class="project-content">
-              <h3>KAU Hospital Management Database System</h3>
-              <p class="project-title">Database</p>
-              <p class="project-description">
-                Designed and implemented a full-stack hospital management database system as part of an administration database
-                course CPIT-345.
-                The system was deployed on both SQL Server and Azure SQL Database,
-                demonstrating proficiency across local and cloud database environments.
-                Key implementation areas included role-based access control with five distinct user roles
-                (admin, doctor, nurse, receptionist, and auditor)
-                to enforce least-privilege data access, fine-grained auditing to monitor and
-                log sensitive operations and a comprehensive backup and recovery strategy combining full,
-                transaction log, and incremental backups to ensure data resilience.
-                This project strengthened practical skills in database design, security implementation,
-                access control management, and cloud database administration using Azure.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                  <li>Yousef Samman</li>
-                  <li>Abdulrahman Monaquel</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a href="" class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-          </div>
-            <!-- Project Card 10 -->
-            <div class="project-card">
-            <div class="project-image-slider">
-              <img src="assets/440 pic1.png" alt="Sentiment Distribution" class="active" />
-              <img src="assets/440 pic2.png" alt="Tweet length distribution" />
-              <img src="assets/440 pic3.png" alt="Negative tweets" />
-              <img src="assets/440 pic4.png" alt="Positive tweets" />
-              <img src="assets/440 pic5.png" alt="Model Accuracy comparison" />
-              <img src="assets/440 pic6.png" alt="Naive payes & Logistic Regression" />
-              
-              <button class="slider-btn prev-btn">&#10094;</button>
-              <button class="slider-btn next-btn">&#10095;</button>
-            </div>
-
-            <div class="project-content">
-              <h3>Sentiment Analysis of Twitter Posts Using Machine Learning </h3>
-              <p class="project-title">Data Mining</p>
-              <p class="project-description">
-              Built a sentiment classification system for CPIT440 using the Sentiment140 dataset, 
-              training on a cleaned sample of approximately 9,900 tweets. Implemented a full NLP pipeline 
-              including text cleaning, tokenization, stopword removal, and TF-IDF feature extraction 
-              (2,000 unigram features), then trained and evaluated Multinomial Naive Bayes and Logistic 
-              Regression classifiers with 3-fold cross-validation. Logistic Regression achieved the best
-               test accuracy (~72.8%), slightly outperforming Naive Bayes (~71.9%). Conducted exploratory 
-               data analysis including class distribution, tweet length histograms, and word clouds, and produced confusion matrices to 
-              analyze model errors. Used Python, pandas, NLTK, scikit-learn, matplotlib, and seaborn throughout.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                  <li>Waleed Albeladi</li>
-                  <li>Mazen Alshehri</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/Abdulrahman-Barashid/Sentiment-Analysis-CPIT-440-project" class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-          </div>
-            <!-- Project Card 11 -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="assets/425 pic1.png" alt="Project 11" />
-            </div>
-            <div class="project-content">
-              <h3>Security Awareness Campaign: Password Security & MFA</h3>
-              <p class="project-title">Information Security</p>
-              <p class="project-description">
-                Co-led a 3-day cybersecurity awareness campaign for CPIT-425, targeting password security and MFA
-                adoption among Faculty students. Surveyed
-                50 students to identify knowledge gaps
-                (48% had no MFA enabled, 40% unfamiliar with password managers),
-                then created and distributed a bilingual awareness poster and an
-                instructional video covering Have I Been Pwned, Google 2FA setup, and Bitwarden.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                  <li>Amer Bugshan</li>
-                  <li>Abdulrahman Monaquel</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a href="" class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-          </div>
-            <!-- Project Card 12 -->
-          <div class="project-card">
-            <div class="project-image">
-              <img src="assets/490 pic1.png" alt="Project 12" />
-            </div>
-            <div class="project-content">
-              <h3>Personalized Umrah Itinerary Planner App - Cloud Deployment</h3>
-              <p class="project-title">Cloud Computing Architecture</p>
-              <p class="project-description">
-              Designed and deployed a highly available, scalable cloud architecture on Microsoft Azure
-               for "Pilgrim Plan," a React-based Umrah itinerary planning application with an AI-powered backend.
-                The deployment used two compute types (Virtual Machines for the frontend and a serverless 
-                Function App running a Python AI server) and two storage types (OS disk/block storage and Blob/object storage). 
-                The architecture incorporated Application Gateway-based load balancing across multiple VMs for fault tolerance.
-                 Networking and security were managed through virtual 
-                  networks and network security groups. The project demonstrated practical skills in cloud architecture design, 
-              high availability planning, and balancing elastic versus fixed-cost compute strategies.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                  <li>Abdulrahman Monaquel</li>
-                  <li>Mazen Alshehri</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a href="" class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-          </div>
-            <!-- Project Card 13 -->
-            <div class="project-card">
-            <div class="project-image-slider">
-              <img src="assets/499 pic8 Poster.png" alt="Poster" class="active" />
-              <img src="assets/499 pic1 firstFloor.png" alt="First Floor" />
-              <img src="assets/499 pic6 2ndfloor.png" alt="2nd Floor" />
-              <img src="assets/499 pic2 LightOut puzzle.png" alt="LightOut Puzzle" />
-              <img src="assets/499 pic3 Coding puzzle.png" alt="Coding Puzzle" />
-              <img src="assets/499 pic4 Hiding.png" alt="Hiding in Closet" />
-              <img src="assets/499 pic5 monster Encounter.png" alt="Monster Encounter" />
-              <img src="assets/499 pic7 Website HomePage.png" alt="Website Home Page" />
-              <button class="slider-btn prev-btn">&#10094;</button>
-              <button class="slider-btn next-btn">&#10095;</button>
-            </div>
-
-            <div class="project-content">
-              <h3>Educational Horror Game</h3>
-              <p class="project-title">Senior Project "Lost Byte"</p>
-              <p class="project-description">
-              Co-developed "Lost Byte," a first-person psychological horror game set in KAU's FCIT building, 
-              combining immersive gameplay with educational IT puzzles. The game was
-               built in Unreal Engine 5 using C++ and Blueprints, with 3D assets created in Blender.
-                Implemented core gameplay systems including an AI-driven chaser enemy,
-                 a jumpscare sequence with camera takeover logic, and a power-drain/lighting system with frame-rate-independent 
-                 countdown mechanics. Built a companion React website featuring OTP-based email verification (KAU and PayPal flows), 
-                 Firebase/Firestore integration for one-time Steam key distribution, and a game gallery, 
-                 deployed via GitHub Actions with automated CI/CD. 
-                  Used for version control via Diversion and Git.
-              </p>
-              <div class="project-team">
-                <h4>Team Members:</h4>
-                <ul>
-                  <li>Abdulrahman Barashid</li>
-                  <li>Fahad AlHawas</li>
-                  <li>Rayan AlShehri</li>
-                </ul>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/Abdulrahman-Barashid/Lost-Byte-senior-project-website" class="project-link"
-                  ><i class="fab fa-github"></i> Source Code</a
-                >
-              </div>
-            </div>
-
-          </div>
+        <!--
+          Cards are generated by projects.js from the list in projects-data.js.
+          To add, edit or remove a project, change projects-data.js only.
+        -->
+        <div id="projects-grid" class="projects-grid"></div>
       </div>
-    </section>
+    </main>
 
-    <!-- Footer -->
-    <footer>
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
       <div class="container">
-        <div class="footer-content">
-          <div class="footer-logo">
-            <h3>Abdulrahman Barashid</h3>
-            <p>Designer & Developer</p>
-          </div>
-          <div class="social-links">
-            <h3>Contact Me</h3>
-            <div class="social-icons">
-              <a href="https://github.com/Abdulrahman-Barashid" target="_blank"
-                ><i class="fab fa-github"></i
-              ></a>
-              <a
-                href="https://www.linkedin.com/in/abdulrahman-barashid-03748a21b/"
-                target="_blank"
-                ><i class="fab fa-linkedin"></i
-              ></a>
-              <a href="https://x.com/D7oOom1357" target="_blank"
-                ><i class="fa-brands fa-x-twitter"></i
-              ></a>
-            </div>
-          </div>
+        <div class="footer-brand">
+          <strong>Abdulrahman Barashid</strong>
+          <span>SOC Analyst</span>
         </div>
-        <div class="copyright">
-          <p>&copy; 2025 Abdulrahman Barashid.</p>
+        <div class="social-icons">
+          <a href="https://github.com/Abdulrahman-Barashid" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/abdulrahman-barashid-03748a21b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://x.com/D7oOom1357" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
         </div>
+        <p class="footer-copy">&copy; <span data-year>2026</span> Abdulrahman Barashid</p>
       </div>
     </footer>
 
+    <!-- Order matters: data first, then the code that uses it -->
+    <script src="projects-data.js"></script>
+    <script src="background.js"></script>
+    <script src="script.js"></script>
     <script src="projects.js"></script>
   </body>
 </html>

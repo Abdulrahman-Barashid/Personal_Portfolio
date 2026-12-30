@@ -3,202 +3,141 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="styles.css" />
-    <!-- Font Awesome to include solid, brands and more icons -->
+    <meta
+      name="description"
+      content="Abdulrahman Barashid - SOC Analyst and IT graduate from King Abdulaziz University. Open to SOC Analyst roles."
+    />
+    <title>Abdulrahman Barashid | SOC Analyst</title>
+
+    <!-- Fonts + icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
     />
-
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
-    <!-- GitHub Calendar CSS -->
-    <link
-      rel="stylesheet"
-      href="https://unpkg.com/github-calendar@latest/dist/github-calendar-responsive.css"
-    />
+
+    <link rel="stylesheet" href="styles.css" />
   </head>
+
   <body>
-    <!-- Navigation Bar -->
+    <!-- ===== Navigation ===== -->
     <nav class="navbar">
-      <div class="logo">Welcome to Abdulrahman's world</div>
-      <ul class="nav-links">
-        <li><a href="#home" class="active">Home</a></li>
-        <li><a href="projects.html">Projects</a></li>
-      </ul>
+      <div class="container">
+        <a href="index.html" class="logo">
+          <span class="logo-mark"><i class="fa-solid fa-shield-halved"></i></span>
+          <span class="logo-text">Abdulrahman Barashid</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="certifications.html">Certifications</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
     </nav>
 
-    <!-- Home Section -->
-    <section id="home">
+    <!-- ===== Main: About Me card (only content on the home page) ===== -->
+    <main>
       <div class="container">
-        <div class="about-me-section">
-          <div class="about-me-container">
-            <div class="profile-image">
-              <div class="image-container">
-                <img src="assets/MyPic.jpg?v=2025" alt="Profile picture" />
-              </div>
-            </div>
-            <div class="about-me-content">
-              <h2 class="section-title">
-                About <span class="highlight">Me</span>
-              </h2>
-              <p class="student-info">
-                I am Abdulrahman Barashid from Jeddah, Saudi Arabia. I am fresh
-                <span class="highlight">IT</span> graduate from King Abdulaziz
-                University, Faculty of Computing and Information Technology
-                (FCIT).
-              </p>
-
-              <p class="about-description">
-                Highly motivated and passionate about CyberSecurity with
-                extensive knowledge in penetration testing and Software Development.
-                Aiming to leverage technical expertise to explore diverse
-                aspects of IT, develop innovative software solutions and
-                contribute to transformative change in my country's
-                technological landscape.
-              </p>
-              <p>Feel free to contact me</p>
-              <div class="contact-item">
-                <i class="fas fa-phone" aria-label="Phone"></i>
-                <span>0533454475</span>
-                &nbsp;&nbsp;
-                <i class="fas fa-envelope" aria-label="Email"></i>
-                <span>abarashid23@gmail.com</span>
-              </div>
-            </div>
+        <article class="about-card reveal">
+          <!-- Photo -->
+          <div class="about-photo">
+            <img src="assets/MyPic.jpg?v=2025" alt="Portrait of Abdulrahman Barashid" />
           </div>
-        </div>
 
-        <!-- Professional Skillset Section -->
-        <div class="skillset-section">
-          <h2 class="section-title">
-            Professional <span class="highlight">Skillset</span>
-          </h2>
-          <div class="skills-container">
-            <div class="skill-card">
-              <div class="skill-icon" aria-label="HTML5">
-                <i class="fa-brands fa-html5" title="HTML"></i>
-              </div>
-            </div>
-            <div class="skill-card">
-              <div class="skill-icon" aria-label="React">
-                <i class="fa-brands fa-react" title="React"></i>
-              </div>
-            </div>
-            <div class="skill-card">
-              <div class="skill-icon" aria-label="Figma">
-                <i class="fa-brands fa-figma" title="Figma"></i>
-              </div>
-            </div>
-            <div class="skill-card">
-              <div class="skill-icon" aria-label="GitHub">
-                <i class="fa-brands fa-github" title="GitHub"></i>
-              </div>
-            </div>
-            <div class="skill-card">
-              <div class="skill-icon" aria-label="JavaScript">
-                <i class="fab fa-js" title="JavaScript"></i>
-              </div>
-            </div>
-            <div class="skill-card">
-              <div class="skill-icon" aria-label="Python">
-                <i class="fab fa-python" title="Python"></i>
-              </div>
-            </div>
-            <div class="skill-card">
-              <div class="skill-icon" aria-label="Java">
-                <i class="fab fa-java" title="Java"></i>
-              </div>
-            </div>
-            <div class="skill-card">
-              <div class="skill-icon" aria-label="Git">
-                <i class="fa-brands fa-git" title="Git"></i>
-              </div>
-            </div>
-            <div class="skill-card">
-              <div class="skill-icon" aria-label="CSS3">
-                <i class="fa-brands fa-css3-alt" title="CSS"></i>
-              </div>
-            </div>
-          </div>
-        </div>
+          <!-- Text + skills + buttons -->
+          <div class="about-body">
+            <span class="badge-available">
+              <span class="dot"></span>
+              Open to SOC Analyst roles &middot; Available immediately
+            </span>
 
-        <!-- Tools Section -->
-        <div class="tools-section">
-          <h2 class="section-title">
-            Tools <span class="highlight">I use</span>
-          </h2>
-          <div class="tools-container">
-            <div class="tool-card">
-              <div class="tool-icon" aria-label="Linux">
-                <i class="fab fa-linux" title="Linux"></i>
-              </div>
-            </div>
-            <div class="tool-card">
-              <div class="tool-icon" aria-label="Code Editor">
-                <i class="fa-solid fa-code" title="VS code"></i>
-              </div>
-            </div>
-          </div>
-        </div>
+            <header>
+              <h1 class="about-name">
+                Abdulrahman <span class="gradient-text">Barashid</span>
+              </h1>
+              <p class="about-role">SOC Analyst &middot; Jeddah, Saudi Arabia</p>
+            </header>
 
-        <!-- Code Section -->
-        <div class="code-section">
-          <h2 class="section-title">
-            Days <span class="highlight">I code</span>
-          </h2>
-          <div class="code-container">
-            <!-- GitHub Calendar will be inserted here -->
-            <div class="calendar"></div>
-            <p class="calendar-info">
-              Check out more contributions on my
-              <a href="https://github.com/Abdulrahman-Barashid" target="_blank"
-                >GitHub profile</a
-              >
+            <p class="about-text">
+              Aspiring SOC Analyst and Information Technology graduate from the Faculty of 
+              Computing and Information Technology (FCIT) at King Abdulaziz University, 
+              with a strong interest in cybersecurity and hands-on experience in penetration testing,
+               vulnerability assessment, networking. Passionate about identifying security threats,
+                analyzing vulnerabilities, and contributing to effective security operations.
             </p>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- Footer -->
-    <footer>
-      <div class="container">
-        <div class="footer-content">
-          <div class="footer-logo">
-            <h3>Abdulrahman Barashid</h3>
-            <p>Designer & Developer</p>
-          </div>
-          <div class="social-links">
-            <h3>Contact Me</h3>
-            <div class="social-icons">
-              <a href="https://github.com/Abdulrahman-Barashid" target="_blank"
-                ><i class="fab fa-github"></i
-              ></a>
-              <a
-                href="https://www.linkedin.com/in/abdulrahman-barashid-03748a21b/"
-                target="_blank"
-                ><i class="fab fa-linkedin"></i
-              ></a>
-              <a href="https://x.com/D7oOom1357" target="_blank"
-                ><i class="fa-brands fa-x-twitter"></i
-              ></a>
+
+            <!-- Contact buttons -->
+            <div class="about-actions">
+              <div class="btn-row">
+                <a href="contact.html" class="btn btn-primary">
+                  <i class="fa-solid fa-paper-plane"></i> Contact Me
+                </a>
+                <a href="projects.html" class="btn btn-secondary">
+                  <i class="fa-solid fa-folder-open"></i> View Projects
+                </a>
+              </div>
             </div>
           </div>
+        </article>
+
+        <!-- ===== Skills: two rows that scroll horizontally =====
+             script.js duplicates the chips so the loop is seamless.
+             Add or remove skills by editing the <span> chips below. -->
+        <section class="skills-marquee reveal" style="--i: 2" aria-label="Skills">
+          <h2 class="marquee-label">Security skills</h2>
+          <div class="marquee" data-marquee>
+            <div class="marquee-track">
+              <span class="chip chip-accent"><i class="fa-solid fa-magnifying-glass-chart" style="color: #38bdf8"></i>SIEM</span>
+              <span class="chip chip-accent"><img class="skill-logo" src="assets/icons/splunk.svg" alt="" onerror="this.remove()" />Splunk</span>
+              <span class="chip chip-accent"><img class="skill-logo" src="assets/icons/wireshark.svg" alt="" onerror="this.remove()" />Wireshark</span>
+              <span class="chip chip-accent"><i class="fa-solid fa-bug" style="color: #22d3ee"></i>Nessus</span>
+              <span class="chip chip-accent"><img class="skill-logo" src="assets/icons/metasploit.svg" alt="" onerror="this.remove()" />Metasploit</span>
+              <span class="chip chip-accent"><img class="skill-logo" src="assets/icons/bash.svg" alt="" onerror="this.remove()" />Bash</span>
+              <span class="chip chip-accent"><img class="skill-logo" src="assets/icons/linux.svg" alt="" onerror="this.remove()" />Linux</span>
+            </div>
+          </div>
+
+          <h2 class="marquee-label">Development skills</h2>
+          <div class="marquee marquee--reverse" data-marquee>
+            <div class="marquee-track">
+              <span class="chip"><img class="skill-logo" src="assets/icons/python.svg" alt="" onerror="this.remove()" />Python</span>
+              <span class="chip"><i class="fa-brands fa-java" style="color: #f89820"></i>Java</span>
+              <span class="chip"><img class="skill-logo" src="assets/icons/javascript.svg" alt="" onerror="this.remove()" />JavaScript</span>
+              <span class="chip"><img class="skill-logo" src="assets/icons/react.svg" alt="" onerror="this.remove()" />React</span>
+              <span class="chip"><img class="skill-logo" src="assets/icons/html5.svg" alt="" onerror="this.remove()" />HTML &amp; CSS</span>
+              <span class="chip"><img class="skill-logo" src="assets/icons/github.svg" alt="" onerror="this.remove()" />Git &amp; GitHub</span>
+              <span class="chip"><img class="skill-logo" src="assets/icons/figma.svg" alt="" onerror="this.remove()" />Figma</span>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-brand">
+          <strong>Abdulrahman Barashid</strong>
+          <span>SOC Analyst</span>
         </div>
-        <div class="copyright">
-          <p>&copy; 2025 Abdulrahman Barashid.</p>
+        <div class="social-icons">
+          <a href="https://github.com/Abdulrahman-Barashid" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/abdulrahman-barashid-03748a21b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://x.com/D7oOom1357" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
         </div>
+        <p class="footer-copy">&copy; <span data-year>2026</span> Abdulrahman Barashid</p>
       </div>
     </footer>
 
-    <!-- GitHub Calendar JS -->
-    <script src="https://unpkg.com/github-calendar@latest/dist/github-calendar.min.js"></script>
-    <!-- scripts -->
+    <script src="background.js"></script>
     <script src="script.js"></script>
-    <script src="Github.JS"></script>
   </body>
 </html>

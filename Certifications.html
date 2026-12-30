@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Certifications held by Abdulrahman Barashid: eJPT, INE Certified Cloud Associate (ICCA) and CompTIA Security+."
+    />
+    <title>Certifications | Abdulrahman Barashid</title>
+
+    <!-- Fonts + icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- ===== Navigation ===== -->
+    <nav class="navbar">
+      <div class="container">
+        <a href="index.html" class="logo">
+          <span class="logo-mark"><i class="fa-solid fa-shield-halved"></i></span>
+          <span class="logo-text">Abdulrahman Barashid</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="certifications.html" class="active" aria-current="page">Certifications</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <div class="container">
+        <header class="page-header reveal">
+          <p class="eyebrow">Credentials</p>
+          <h1 class="page-title">Professional <span class="gradient-text">Certifications</span></h1>
+          <p class="page-subtitle">
+            Industry certifications covering offensive security, cloud
+            fundamentals and core cybersecurity knowledge.
+          </p>
+        </header>
+
+        <!--
+          HOW TO ADD A CERTIFICATION: copy one <article class="cert-card"> block below.
+          Optional extras once you have them (paste inside .cert-body, before </div> of the card):
+
+          <dl class="cert-meta">
+            <div><dt>Issued</dt><dd>Month YYYY</dd></div>
+            <div><dt>Credential ID</dt><dd>XXXXXXXX</dd></div>
+          </dl>
+          <a href="VERIFY-LINK" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-small">
+            <i class="fa-solid fa-circle-check"></i> Verify Credential
+          </a>
+        -->
+        <div class="cert-grid">
+          <!-- ===== eJPT ===== -->
+          <article class="cert-card reveal" style="--i: 1">
+            <div class="cert-header">
+              <div class="contact-icon"><i class="fa-solid fa-user-secret"></i></div>
+              <p class="cert-issuer">INE Security</p>
+            </div>
+            <div class="cert-body">
+              <h2 class="cert-title">eJPT</h2>
+              <p class="cert-fullname">eLearnSecurity Junior Penetration Tester</p>
+              <p class="cert-description">
+                Hands-on practical certification that validates the ability to
+                assess and attack systems in a simulated network environment,
+                from enumeration and vulnerability assessment to exploitation.
+                The offensive perspective strengthens how I detect, triage and
+                investigate threats.
+              </p>
+              <div class="cert-skills">
+                <h3 class="cert-label">Skills validated</h3>
+                <div class="chip-list">
+                  <span class="chip chip-accent">Network Enumeration</span>
+                  <span class="chip chip-accent">Vulnerability Assessment</span>
+                  <span class="chip chip-accent">Exploitation</span>
+                  <span class="chip chip-accent">Web App Basics</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== ICCA ===== -->
+          <article class="cert-card reveal" style="--i: 2">
+            <div class="cert-header">
+              <div class="contact-icon"><i class="fa-solid fa-cloud"></i></div>
+              <p class="cert-issuer">INE</p>
+            </div>
+            <div class="cert-body">
+              <h2 class="cert-title">ICCA</h2>
+              <p class="cert-fullname">INE Certified Cloud Associate</p>
+              <p class="cert-description">
+                Vendor-neutral certification covering foundational cloud
+                knowledge across AWS, Azure and Google Cloud. It supports my
+                work securing and monitoring cloud environments, including the
+                Azure deployment completed in my university projects.
+              </p>
+              <div class="cert-skills">
+                <h3 class="cert-label">Skills validated</h3>
+                <div class="chip-list">
+                  <span class="chip chip-accent">Cloud Foundations</span>
+                  <span class="chip chip-accent">Multi-Cloud</span>
+                  <span class="chip chip-accent">Identity &amp; Access</span>
+                  <span class="chip chip-accent">Security &amp; Compliance</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- ===== Security+ ===== -->
+          <article class="cert-card reveal" style="--i: 3">
+            <div class="cert-header">
+              <div class="contact-icon"><i class="fa-solid fa-lock"></i></div>
+              <p class="cert-issuer">CompTIA</p>
+            </div>
+            <div class="cert-body">
+              <h2 class="cert-title">Security+</h2>
+              <p class="cert-fullname">CompTIA Security+</p>
+              <p class="cert-description">
+                Globally recognised baseline certification for core
+                cybersecurity skills. It validates the knowledge required for
+                security operations roles, including threat identification,
+                risk mitigation and incident response.
+              </p>
+              <div class="cert-skills">
+                <h3 class="cert-label">Skills validated</h3>
+                <div class="chip-list">
+                  <span class="chip chip-accent">Threats &amp; Vulnerabilities</span>
+                  <span class="chip chip-accent">Security Operations</span>
+                  <span class="chip chip-accent">Incident Response</span>
+                  <span class="chip chip-accent">Risk &amp; Governance</span>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-brand">
+          <strong>Abdulrahman Barashid</strong>
+          <span>SOC Analyst</span>
+        </div>
+        <div class="social-icons">
+          <a href="https://github.com/Abdulrahman-Barashid" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/abdulrahman-barashid-03748a21b/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://x.com/D7oOom1357" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+        <p class="footer-copy">&copy; <span data-year>2026</span> Abdulrahman Barashid</p>
+      </div>
+    </footer>
+
+    <script src="background.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
