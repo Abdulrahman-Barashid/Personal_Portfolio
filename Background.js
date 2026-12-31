@@ -1,5 +1,5 @@
 /* =========================================================
-   background.js - "Blue team" animated background
+   Background.js - "Blue team" animated background
 
    What you see (all very subtle, behind the page content):
      - a network of monitored assets (dots) linked to each other

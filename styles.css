@@ -304,9 +304,45 @@ main {
   background: var(--whatsapp);
 }
 
+/* shown for 2 seconds after a Copy button is clicked */
+.btn.is-copied {
+  color: var(--success);
+  border-color: var(--success);
+}
+
 .btn-small {
   padding: 9px 14px;
   font-size: 0.85rem;
+}
+
+/* "Copy Email" button after a successful copy */
+.btn.is-copied {
+  color: var(--success);
+  border-color: var(--success);
+}
+
+/* Small message at the bottom of the screen (script.js showToast) */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 28px;
+  z-index: 200;
+  max-width: min(92vw, 460px);
+  padding: 14px 20px;
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  background: var(--surface-2);
+  border: 1px solid var(--border-strong);
+  box-shadow: var(--shadow);
+  opacity: 0;
+  transform: translate(-50%, 12px);
+  pointer-events: none;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.toast.is-visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
 }
 
 .btn-row {
@@ -417,15 +453,6 @@ main {
 
 .about-text {
   color: var(--muted);
-}
-
-.skill-group h2 {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: 10px;
 }
 
 .about-actions {
@@ -631,6 +658,7 @@ main {
 .project-description.is-clamped {
   display: -webkit-box;
   -webkit-line-clamp: 4;
+  line-clamp: 4;
   -webkit-box-orient: vertical;
   overflow: hidden;
 }
