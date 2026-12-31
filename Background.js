@@ -16,12 +16,12 @@
 
   /* ---------- CONFIG: change these to tune the look ---------- */
   const CONFIG = {
-    nodesPerPixel: 1 / 21000,   // density of assets (more = busier)
+    nodesPerPixel: 1 / 12000,   // density of assets (more = busier)
     minNodes: 22,
-    maxNodes: 80,
-    linkDistance: 150,          // max distance (px) for a link between assets
+    maxNodes: 140,
+    linkDistance: 170,          // max distance (px) for a link between assets
     nodeSpeed: 0.12,            // drift speed
-    hubChance: 0.09,            // share of nodes that are protected hubs
+    hubChance: 0.14,            // share of nodes that are protected hubs
     shieldRadius: 72,           // radius (px) of a hub's shield perimeter
     threatSpeed: 1.25,          // px per frame (at 60fps)
     threatEveryMs: [2600, 5200],// random wait between threats [min, max]
