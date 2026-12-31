@@ -1,5 +1,5 @@
 /* =========================================================
-   Projects.js
+   projects.js
 
    PART 1 - THE PROJECT LIST (edit this to add / change / remove projects)
      title, category, description  -> text
@@ -450,15 +450,15 @@ function showError(grid, message) {
 function renderProjects() {
   const grid = document.getElementById("projects-grid");
   if (!grid) {
-    console.error('[projects] Missing <div id="projects-grid"> in Projects.html');
+    console.error('[projects] Missing <div id="projects-grid"> in projects.html');
     return;
   }
   if (typeof PROJECTS === "undefined") {
-    showError(grid, "Projects could not be loaded: the PROJECTS list at the top of Projects.js is missing.");
+    showError(grid, "Projects could not be loaded: the PROJECTS list at the top of projects.js is missing.");
     return;
   }
   if (!Array.isArray(PROJECTS) || PROJECTS.length === 0) {
-    showError(grid, "Projects could not be loaded: the PROJECTS list at the top of Projects.js is empty.");
+    showError(grid, "Projects could not be loaded: the PROJECTS list at the top of projects.js is empty.");
     return;
   }
 

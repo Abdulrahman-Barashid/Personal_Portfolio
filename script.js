@@ -1,5 +1,5 @@
 /* =========================================================
-   Script.js - shared by every page
+   script.js - shared by every page
    1. Fade-in animation for elements with the .reveal class
    2. Scrolling skill rows on the home page ([data-marquee])
    3. "Copy" buttons ([data-copy="text to copy"])
@@ -8,7 +8,7 @@
 
 /**
  * Adds .is-visible to .reveal elements when they scroll into view.
- * Exposed on window so Projects.js can call it after it builds the cards.
+ * Exposed on window so projects.js can call it after it builds the cards.
  */
 window.initReveal = function initReveal(root = document) {
   const items = root.querySelectorAll(".reveal:not(.is-visible)");
